@@ -133,7 +133,7 @@ function M.render(lines, w)
     },
     {
       stdin = lines,
-      env = { CLICOLOR_FORCE = '1' },
+      env = { CLICOLOR_FORCE = '1', GLOW_TEXT_SIZING = 'off' },
       text = true
     }
   ):wait()
